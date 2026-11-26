@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/pediatric-cns-workbench",
+  "title": "小童脑宝 · 儿童中枢神经系统肿瘤工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/pediatric-cns-workbench",
+  "description": "面向儿童中枢神经系统肿瘤（髓母细胞瘤/室管膜瘤/胶质瘤等）患儿家庭与临床随访的全周期个人健康工作台",
+  "slug": "pediatric-cns-workbench",
+  "targetUsers": "儿童中枢神经系统肿瘤患儿家长、神经肿瘤专科随访医师",
+  "scenario": "儿童脑肿瘤术后放化疗/质子治疗、分子分型（SHH/WNT/Group3/4、BRAF/H3K27M）与内分泌/神经发育长期随访",
+  "completion": "首诊与分子分型、神经肿瘤全景看板、9大指标分组追踪（含5点一图秀与离散散点）、治疗记录与临床试验精准匹配",
+  "coreFlow": [
+    "建档/导入",
+    "分型与危险度分组",
+    "全周期随访指标与一图秀",
+    "治疗/放化疗记录",
+    "临床试验与科普"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.68
+}

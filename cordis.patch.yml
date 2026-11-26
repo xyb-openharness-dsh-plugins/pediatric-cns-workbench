@@ -1,0 +1,5 @@
+- insert:
+    - id: pediatric-cns-main
+      name: "@xyb-community/pediatric-cns-workbench"
+      config:
+        root: !!js dshHomePath('pediatric-cns')
